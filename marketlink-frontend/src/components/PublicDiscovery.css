@@ -1,4 +1,5 @@
 /* Keep public discovery refinements out of auth and dashboard surfaces. */
+.approved-home .search-note a:focus-visible { outline-color: #efc3aa; }
 :is(.approved-home, .experts-directory) dialog {
   position: fixed;
   inset: 0;
