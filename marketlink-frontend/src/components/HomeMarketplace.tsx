@@ -69,7 +69,9 @@ export default function HomeMarketplace() {
         <label>Agency name <span style={{ fontWeight: 400 }}>(optional)</span><input name="name" value={name} onChange={(event) => setName(event.target.value)} placeholder="Search agency names" /></label>
         <button className="primary" type="submit">Find marketing teams</button>
       </form>
-      <p className="search-note">Looking for one service or a complete marketing team? Start here and refine by expertise.</p>
+      <p className="search-note">Not sure which service you need?{' '}
+        <Link href="/help-me-decide" className="inline-flex min-h-11 items-center font-bold underline underline-offset-4">Help me decide</Link>
+      </p>
     </section></div>
     <div className="wrap">
       <section className="services" aria-label="Provider expertise"><div className="services-title"><h2>Try filtering the example agencies</h2>
