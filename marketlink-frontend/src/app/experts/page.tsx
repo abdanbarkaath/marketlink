@@ -3,7 +3,7 @@ import ExpertsDirectory from '@/components/ExpertsDirectory';
 import { directoryFilters, type DirectoryPayload } from '@/lib/directory';
 import { getBuyerProblemById, getServiceTokensForSubject, getServiceTokensForSubcategory } from '@/lib/marketingTaxonomy';
 
-export const metadata: Metadata = { title: 'Find local marketing teams' };
+export const metadata: Metadata = { title: 'Find marketing teams' };
 
 type Props = { searchParams: Promise<Record<string, string | string[] | undefined>> };
 export default async function ExpertsPage({ searchParams }: Props) {

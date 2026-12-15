@@ -62,10 +62,10 @@ export default function HomeMarketplace() {
 
   return <main className="approved-home two" id="main-content">
     <div className="hero-band"><section className="intro wrap">
-      <h1>Find the right local marketing team for your business.</h1>
-      <p>Compare nearby marketing agencies by their skills, past work and location. Contact the team that fits your business.</p>
-      <form className="search" action="/experts" onSubmit={submit} aria-label="Find marketing agencies">
-        <label>Where is your business?<input name="zip" value={zip} onChange={(event) => setZip(event.target.value)} placeholder="Enter ZIP code" inputMode="numeric" pattern="[0-9]{5}" maxLength={5} autoComplete="postal-code" /></label>
+      <h1>Find the right marketing team for your business.</h1>
+      <p>Compare marketing providers by their skills, past work and location. Contact the team that fits your business.</p>
+      <form className="search" action="/experts" onSubmit={submit} aria-label="Find marketing teams">
+        <label>Business ZIP code <span style={{ fontWeight: 400 }}>(optional)</span><input name="zip" value={zip} onChange={(event) => setZip(event.target.value)} placeholder="Enter ZIP code" inputMode="numeric" pattern="[0-9]{5}" maxLength={5} autoComplete="postal-code" /></label>
         <label>Agency name <span style={{ fontWeight: 400 }}>(optional)</span><input name="name" value={name} onChange={(event) => setName(event.target.value)} placeholder="Search agency names" /></label>
         <button className="primary" type="submit">Find marketing teams</button>
       </form>
@@ -90,7 +90,7 @@ export default function HomeMarketplace() {
         <div className="results">{examples.map((agency) => <ExampleCard key={agency.id} agency={agency} selected={false} onExplore={() => explore(agency)} />)}</div>
       </section>
       <section className="agency-explore" id="agency-explore" aria-labelledby="explore-heading" data-nosnippet>
-        <div className="section-top"><div><h2 id="explore-heading">Explore agencies near you</h2><p className="explore-intro">A sample of how you’ll compare teams and locations in Browse experts.</p></div><Link className="reset" href={browseHref}>Find real marketing teams</Link></div>
+        <div className="section-top"><div><h2 id="explore-heading">Explore example agencies</h2><p className="explore-intro">A sample of how you’ll compare teams and locations in Browse experts.</p></div><Link className="reset" href={browseHref}>Find real marketing teams</Link></div>
         <div className="explore-grid"><div className="results explore-results">{examples.map((agency) => <ExampleCard key={agency.id} agency={agency} compact selected={selectedPin === agency.id} onExplore={() => explore(agency)} />)}</div>
           <aside className="map-column" aria-label="Agency map demonstration"><div className="map">
             <svg viewBox="0 0 400 600" preserveAspectRatio="none" aria-hidden="true"><path fill="#d4e2cd" d="M0 0H128L99 178 0 220ZM400 380l-110 45-22 175h132Z" />
@@ -103,8 +103,8 @@ export default function HomeMarketplace() {
           </div><p className="map-caption">Select a sample pin to see how location browsing works.</p></aside>
         </div>
       </section>
-      <section className="why"><h2>Choose a team.<br />Discuss your needs.</h2><p>Look through an agency’s expertise and past projects. Contact them to discuss which services your business needs, the scope, and the price. You agree on the work and payment directly with the agency.</p></section>
-      <footer className="footer"><span>MarketLink connects local businesses with marketing teams.</span><Link href={browseHref}>Browse real providers</Link></footer>
+      <section className="why"><h2>Choose a team.<br />Discuss your needs.</h2><p>Look through a provider’s expertise and past projects. Contact them to discuss which services your business needs, the scope, and the price. You agree on the work and payment directly with the provider.</p></section>
+      <footer className="footer"><span>MarketLink helps U.S. businesses of all sizes find marketing providers.</span><Link href={browseHref}>Browse real providers</Link></footer>
     </div>
     <dialog ref={dialog} aria-labelledby="example-profile-title"><button className="close" aria-label="Close example profile" onClick={() => dialog.current?.close()}>×</button>
       <p className="dialog-note">Fictional sample agency · Profile demonstration</p><h2 id="example-profile-title">{example?.name}</h2><p>{example?.description}</p>
