@@ -2,11 +2,11 @@
 
 ## Product and audience
 
-MarketLink helps local business owners find nearby marketing providers, compare their work and services, and contact them directly. The parties arrange the work and payment themselves. Providers may be agencies, freelancers, creators, or specialists. Users do not need to know marketing terminology to begin.
+MarketLink helps U.S. businesses of all sizes find suitable marketing providers, compare their work and services, and contact them directly. Location-based discovery is optional. The parties arrange the work and payment themselves. Providers may be agencies, freelancers, creators, or specialists. Users do not need to know marketing terminology to begin.
 
 ## Direction
 
-A practical local marketplace: plain explanations, readable filters, comparable evidence, and direct actions. The founder approved homepage preview B: a navy introduction, modern bold Manrope typography, restrained peach search action, provider showcase, and an Explore section with real results and the existing map. Winnie informs warmth and clarity; Thumbtack informs local discovery and scanability. Do not copy their visual identities.
+The marketplace uses plain explanations, readable filters, comparable evidence, and direct actions. The founder approved homepage preview B with a navy introduction, modern bold Manrope typography, a restrained peach search action, a provider showcase, and an illustrative Explore section. Winnie informs warmth and clarity; Thumbtack informs local discovery and scanability. Do not copy their visual identities.
 
 Public display headings may use Fraunces; operational dashboards, forms, and controls use Manrope. The same neutral surfaces, navy actions, borders, input treatment, and focus rules apply across all routes. Avoid treating each page as an independent design exercise.
 
@@ -43,7 +43,7 @@ Check desktop and mobile screenshots and actual interactions. A clean scanner is
 
 The founder selected preview B, including its lower Explore demonstration. Treat `marketlink-frontend/src/components/HomeMarketplace.css` as the visual authority: navy #192A48, peach #EFC3AA, Manrope, white search module, agency identity banners, and sample map. The scoped implementation lives in HomeMarketplace.css. Preserve its typography weights, navbar, spacing, colors, and input composition.
 
-The landing page explains the marketplace using clearly labeled fictional agency profiles and an illustrative map. Actual listings, live map, richer filters, pagination, and provider contact belong to Browse experts at /experts. Search routes there with the existing supported query parameters. Blank location means general browsing. Five expertise choices filter only the fictional examples and never carry demo service selections into real discovery. Only the search form’s ZIP and agency name are passed to real discovery.
+The landing page explains the marketplace using clearly labeled fictional agency profiles and an illustrative map. Actual listings, live map, richer filters, pagination, and provider contact belong to Browse experts at /experts. Search routes there with the existing supported query parameters. A blank ZIP leaves distance filtering off. Five expertise choices filter only the fictional examples and never carry demo service selections into real discovery. Direct homepage search passes an optional agency name and, when a ZIP is supplied, a ZIP and 10-mile radius. The optional **Help me decide** flow passes the buyer’s selected services to Browse Experts. Buyers targeting nearby customers can enter a ZIP and choose a radius. The radius defaults to 10 miles and is sent only when a ZIP is supplied.
 
 On mobile, retain Browse experts and Sign in without wrapping their labels. Provider subscriptions and direct business/provider arrangements remain the product model.
 

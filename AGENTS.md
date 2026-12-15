@@ -2,7 +2,7 @@
 
 ## Project Identity
 
-MarketLink is a marketplace that connects local businesses with local marketing providers.
+MarketLink is a marketplace that connects U.S. businesses of all sizes with suitable marketing providers. Businesses can optionally narrow their search by location.
 
 This repo has two apps:
 

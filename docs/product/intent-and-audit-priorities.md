@@ -4,10 +4,10 @@
 
 ## Mission and current product decisions
 
-Help U.S. small businesses identify relevant marketing services, compare suitable marketing providers, and reach them with clear expectations. Help independent marketers and agencies present truthful expertise and receive qualified inquiries. Build a useful marketplace; do not optimize for superficial appearance or unsupported impact claims.
+Help U.S. businesses of all sizes identify relevant marketing services, compare suitable marketing providers, and reach them with clear expectations. Help independent marketers and agencies present truthful expertise and receive qualified inquiries. Build a useful marketplace; do not optimize for superficial appearance or unsupported impact claims.
 
 - Preserve the existing public directory and direct search, including shareable service, buyer-goal, location, sort, and filter parameters where supported.
-- An optional guided-discovery entry is a **future approved direction**, not evidence that a questionnaire is shipped. Never replace direct search or force a quiz.
+- The source implements **Help me decide** as an optional guided discovery flow alongside direct provider search. Buyers choose a goal and can optionally describe whether they have a website and whom they want to reach. The flow recommends up to three services with plain-language explanations. Buyers can add or remove services before searching Browse Experts. Buyers targeting nearby customers can optionally enter a ZIP code and choose a radius. The radius defaults to 10 miles and applies only when a ZIP code is supplied. The **start small** option narrows the initial recommendation to one service and suggests requesting a scoped quote. Actual provider prices and affordability need to be confirmed with the provider. Keep Guided Discovery optional. Never replace direct search or require buyers to complete a questionnaire.
 - Preserve existing guest inquiry, provider onboarding, location privacy, publication consent, and other working flows unless a ticket explicitly authorizes a change.
 - The homepage intentionally demonstrates how agency cards, example filters, and an illustrative map work using **fictional, disclosed** profiles. These are teaching/demo content, not actual supply or matching results. Do not remove, replace, or treat them as a product defect solely because they are not real. Check whether the visitor can distinguish samples from live search, and propose a small clarification only if there is an evidenced usability concern.
 - The marketplace includes agencies and individual marketing providers. Do not conduct a wholesale rename of provider/expert/agency/team terminology before an owner-approved terminology decision.
@@ -34,7 +34,7 @@ Provide **keep as is** as a legitimate recommendation. A verified code observati
 
 Never elevate a cosmetic or intentional demo change to P1 merely because it looks different from a model-generated ideal.
 
-Within the same severity, prioritize **real small-business/provider value, a lawful and credible way to observe outcomes, dependencies, effort, and regression risk**. Useful future measures may include reaching a relevant results page, correctly identifying service fit, fewer misdirected journeys, successfully returning to filtered results, and valid inquiry completion. Instrumentation and user studies require separately approved scope and proper privacy/authorization safeguards. Do not fabricate results.
+Within the same severity, prioritize **real value for buyers and providers, a lawful and credible way to observe outcomes, dependencies, effort, and regression risk**. Useful future measures may include reaching a relevant results page, correctly identifying service fit, fewer misdirected journeys, successfully returning to filtered results, and valid inquiry completion. Instrumentation and user studies require separately approved scope and proper privacy/authorization safeguards. Do not fabricate results.
 
 ## Audit handoff format
 
